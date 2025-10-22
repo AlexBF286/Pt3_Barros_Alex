@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Pt3_Barros_Alex</string>
+    <string name="onCreate">onCreate() → s’ha executat %1$d cops</string>
+    <string name="onStart">onStart() → s’ha executat %1$d cops</string>
+    <string name="onRestart">onRestart() → s’ha executat %1$d cops</string>
+    <string name="onResume">onResume() → s’ha executat %1$d cops</string>
+    <string name="onPause">onPause() → s’ha executat %1$d cops</string>
+    <string name="onStop">onStop() → s’ha executat %1$d cops</string>
+    <string name="onDestroy">onDestroy() → s’ha executat %1$d cops</string>
+</resources>

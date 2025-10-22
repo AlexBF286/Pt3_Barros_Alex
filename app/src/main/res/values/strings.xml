@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Pt3_Barros_Alex</string>
+    <string name="onCreate">onCreate() → executed %1$d times</string>
+    <string name="onStart">onStart() → executed %1$d times</string>
+    <string name="onRestart">onRestart() → executed %1$d times</string>
+    <string name="onResume">onResume() → executed %1$d times</string>
+    <string name="onPause">onPause() → executed %1$d times</string>
+    <string name="onStop">onStop() → executed %1$d times</string>
+    <string name="onDestroy">onDestroy() → executed %1$d times</string>
+</resources>
